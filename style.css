@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://as2.ftcdn.net/jpg/16/81/81/15/1000_F_1681811519_wJQugk3nLtMnhVAEHlsBELSXhIpw05Pf.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+h1 {
+    color: white;
+    font-family: cursive;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form {
+    border: 2px solid white;
+    padding: 25px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 10px;
+    background: rgba(118, 99, 99, 0.25);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+}
+
+input {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 4px;
+    padding: 10px;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.gender-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.gender-group label {
+    color: white;
+    font-size: 14px;
+}
+
+
+button {
+    font-family: sans-serif;
+    text-transform: uppercase;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 5px;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+
+@media (max-width: 480px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .gender-group {
+        flex-direction: column;
+        align-items: center;
+    }
+}

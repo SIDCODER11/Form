@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+<form action="https://api.web3forms.com/submit" method="post">
+    <input type="hidden" name="access_key" value="cf57ed06-304f-4bf3-8210-739b0c5586b6">
+  <input type="text" placeholder="First Name">
+  <input type="text"placeholder="Last Name">
+  <input type="email" placeholder="Email">
+  <input type="text" placeholder="Your address">
+  <div class="gender-group">
+      <label><input type="radio" class="gender-radio" name="gender"> Male</label>
+      <label><input type="radio" class="gender-radio" name="gender"> Female</label>
+      <label><input type="radio" class="gender-radio" name="gender"> Other</label>
+  </div>
+  <div class="h-captcha" data-captcha="true"></div>
+
+  <button type="submit">Submit</button>
+</form>
+<script src="https://web3forms.com/client/script.js" async defer>
+    const form = document.getElementById('form');
+
+form.addEventListener('submit', function(e) {
+
+    const hCaptcha = form.querySelector('textarea[name=h-captcha-response]').value;
+
+    if (!hCaptcha) {
+        e.preventDefault();
+        alert("Please fill out captcha field")
+        return
+    }
+});
+</script>
+</body>
+</html>
